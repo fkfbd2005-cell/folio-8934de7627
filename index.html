@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self' blob:; img-src data: blob:; media-src blob:; style-src 'unsafe-inline'; script-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>私人书签</title>
+<style id="cover">
+*{box-sizing:border-box}body{font:15px/1.7 "PingFang SC","Microsoft YaHei",sans-serif;color:#21342d;background:#f4f3ea;margin:0;min-height:100dvh;display:grid;place-items:center;padding:18px}
+form{width:min(400px,100%);padding:32px;border:1px solid #707a692d;border-radius:22px;background:#fffef7;box-shadow:0 11px 42px #1627160c}
+svg{color:#326853}h1{font:700 28px/1.45 "Songti SC","SimSun",serif;margin:18px 0 7px}p{margin:0 0 23px;color:#65736b}
+input,button{font:inherit;border-radius:10px;padding:12px 14px}input[type=password]{width:100%;background:transparent;border:1px solid #81948a8c;font-size:16px;color:inherit}
+label{display:flex;gap:8px;font-size:14px;align-items:center;margin:15px 0 19px}input[type=checkbox]{width:16px;height:16px;accent-color:#26634e;margin:0}
+button{background:#255b49;border:0;color:#fffdf6;width:100%;cursor:pointer}button:disabled{opacity:.65}output{font-size:14px;color:#a75a39;display:block;margin-top:12px}output:empty{display:none}
+@media(prefers-color-scheme:dark){body{background:#152024;color:#f0efe7}form{background:#202f32}p{color:#b7c5bf}svg{color:#9bccb2}button{background:#33725b}output{color:#e7a182}}
+</style>
+<script defer src="./open.js?v=97246e0d3842"></script>
+</head>
+<body>
+<form id="unlock">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" width="44" aria-hidden="true"><path d="M10 6h27v36L23 32 10 42Z" stroke-linejoin="round"/><rect x="18" y="17" width="11" height="9" rx="2"/><path d="M20 17v-3a3.5 3.5 0 0 1 7 0v3"/></svg>
+<h1>私人书签</h1>
+<p>请扫描自己的入口二维码，或粘贴访问码。</p>
+<input id="code" placeholder="访问码" aria-label="访问码" type="password" autocomplete="off" required spellcheck="false" autocapitalize="off">
+<label><input id="remember" type="checkbox">在这台私人设备上记住入口</label>
+<button type="submit">打开书签</button>
+<output aria-live="polite"></output>
+<noscript>需要启用 JavaScript。</noscript>
+</form>
+</body></html>
